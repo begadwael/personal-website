@@ -1,6 +1,6 @@
 # begad.
 
-personal website — the engineering-notebook edition. graph paper, draggable stickers, casual copy.
+personal website: graph paper, draggable stickers, casual copy.
 
 ## run it
 
@@ -19,9 +19,6 @@ npm run build    # production build
 | notes / blog posts | `content/notes/*.md` (frontmatter: `title`, `date`, `excerpt`) |
 | footer copy | `components/Sections.tsx` |
 
-To add a note: drop a new `.md` file in `content/notes/`. It shows up automatically, newest first.
-
-The two existing notes are **starter drafts** — replace them with your own writing.
 
 ## design tokens
 
