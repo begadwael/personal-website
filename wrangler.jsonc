@@ -1,0 +1,12 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "personal-website",
+  "compatibility_date": "2026-07-08",
+  // Static-assets-only Worker: serve the exported ./out folder directly.
+  // No "main" worker script and no OpenNext adapter — this is a plain
+  // static site (Next.js output: "export").
+  "assets": {
+    "directory": "./out",
+    "not_found_handling": "404-page"
+  }
+}
