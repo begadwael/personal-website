@@ -13,9 +13,9 @@ export function Currently() {
     <section id="currently">
       <div className="wrap">
         <div className="section-head">
-          <span className="eyebrow">the now page</span>
-          <h2>currently</h2>
-          <span className="annotation">i do update this</span>
+          <span className="eyebrow">The now page</span>
+          <h2>Currently</h2>
+          <span className="annotation">I will try to update this</span>
         </div>
         <div className="now-grid">
           {currently.map((item) => (
@@ -29,7 +29,7 @@ export function Currently() {
             </div>
           ))}
         </div>
-        <p className="now-stamp">last updated: {currentlyUpdated}</p>
+        <p className="now-stamp">Last updated: {currentlyUpdated}</p>
       </div>
     </section>
   );
@@ -40,9 +40,9 @@ export function Projects() {
     <section id="work">
       <div className="wrap">
         <div className="section-head">
-          <span className="eyebrow">the work</span>
-          <h2>things i&apos;ve shipped</h2>
-          <span className="annotation">real clients, real deployments</span>
+          <span className="eyebrow">The work</span>
+          <h2>Things I&apos;ve shipped</h2>
+          <span className="annotation">Real clients, real deployments</span>
         </div>
         <div className="projects-grid">
           {projects.map((p) => (
@@ -70,8 +70,8 @@ export function Story() {
     <section id="story">
       <div className="wrap">
         <div className="section-head">
-          <span className="eyebrow">the origin story</span>
-          <h2>the story so far</h2>
+          <span className="eyebrow">The origin story</span>
+          <h2>The story so far</h2>
         </div>
         <div className="story-list">
           {story.map((s) => (
@@ -93,9 +93,9 @@ export function NotesPreview() {
     <section id="notes">
       <div className="wrap">
         <div className="section-head">
-          <span className="eyebrow">the notes</span>
-          <h2>occasional writing</h2>
-          <span className="annotation">when something&apos;s worth writing down</span>
+          <span className="eyebrow">The notes</span>
+          <h2>Occasional writing</h2>
+          <span className="annotation">When something&apos;s worth writing down</span>
         </div>
         <div className="notes-list">
           {notes.map((n) => (
@@ -109,7 +109,7 @@ export function NotesPreview() {
         {allNotes.length > notes.length && (
           <div className="notes-more">
             <Link href="/notes" className="btn">
-              all notes ({allNotes.length}) →
+              All notes ({allNotes.length}) →
             </Link>
           </div>
         )}
@@ -123,12 +123,12 @@ export function Footer() {
     <footer className="footer" id="hi">
       <div className="wrap">
         <h2>
-          got a project, a role, or a question?{" "}
-          <span>my inbox is open.</span>
+          Got a project, a role, or a question?{" "}
+          <span>My inbox is open.</span>
         </h2>
         <div className="footer-links">
           <a href={`mailto:${links.email}`} className="btn btn-primary">
-            email me
+            Email me
           </a>
           <a
             href={links.github}
@@ -136,15 +136,15 @@ export function Footer() {
             target="_blank"
             rel="noreferrer"
           >
-            github
+            GitHub
           </a>
           <a href={links.linkedin} className="btn" target="_blank" rel="noreferrer">
-            linkedin
+            LinkedIn
           </a>
         </div>
         <div className="footer-fine">
-          <span>© 2026 begad moussa</span>
-          <span>designed and built by me, in next.js</span>
+          <span>© 2026 Begad Moussa</span>
+          <span>Designed and built by me, in Next.js</span>
         </div>
       </div>
     </footer>

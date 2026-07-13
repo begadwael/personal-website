@@ -16,7 +16,7 @@ export async function generateMetadata({
 }) {
   const { slug } = await params;
   const note = getNote(slug);
-  return { title: note ? `${note.title} — begad moussa` : "note not found" };
+  return { title: note ? `${note.title} — Begad Moussa` : "Note not found" };
 }
 
 export default async function NotePage({
@@ -36,7 +36,7 @@ export default async function NotePage({
       <main>
         <article className="article">
           <Link href="/notes" className="article-back">
-            ← back to notes
+            ← Back to notes
           </Link>
           <h1>{note.title}</h1>
           <span className="article-date">{note.date}</span>

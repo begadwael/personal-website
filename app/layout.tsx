@@ -32,9 +32,9 @@ const mono = IBM_Plex_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "begad moussa · software engineer",
+  title: "Begad Moussa · Software Engineer",
   description:
-    "co-founder & lead engineer at m64 technologies in dubai. i build software for restaurants, construction firms, and whoever has a process worth automating.",
+    "Co-founder & lead engineer at M64 Technologies in Dubai. I build software for restaurants, construction firms, and whoever has a process worth automating.",
 };
 
 export default function RootLayout({

@@ -4,8 +4,8 @@ import { Footer } from "@/components/Sections";
 import { getNotes } from "@/lib/notes";
 
 export const metadata = {
-  title: "notes — begad moussa",
-  description: "occasional writing about building software.",
+  title: "Notes — Begad Moussa",
+  description: "Occasional writing about building software.",
 };
 
 export default function NotesPage() {
@@ -22,9 +22,9 @@ export default function NotesPage() {
         <section>
           <div className="wrap">
             <div className="section-head">
-              <span className="eyebrow">the notes</span>
-              <h2>occasional writing</h2>
-              <span className="annotation">when something&apos;s worth writing down</span>
+              <span className="eyebrow">The notes</span>
+              <h2>Occasional writing</h2>
+              <span className="annotation">When something&apos;s worth writing down</span>
             </div>
             <NotesList notes={notes} />
           </div>

@@ -25,7 +25,7 @@ export default function NotesList({ notes }: { notes: NoteMeta[] }) {
   return (
     <>
       <div className="notes-list" id="notes-top" style={{ scrollMarginTop: "84px" }}>
-        {notes.length === 0 && <p>nothing here yet.</p>}
+        {notes.length === 0 && <p>Nothing here yet.</p>}
         {visible.map((n) => (
           <Link key={n.slug} href={`/notes/${n.slug}`} className="note-card">
             <h3>{n.title}</h3>

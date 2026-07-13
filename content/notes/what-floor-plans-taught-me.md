@@ -1,17 +1,17 @@
 ---
-title: "notes from building a floor plan editor"
+title: "Notes from building a floor plan editor"
 date: "2026-06-20"
-excerpt: "things i didn't expect while building resvo."
+excerpt: "Things I didn't expect while building Resvo."
 ---
 
-going in, i thought the hard part of resvo would be the real-time sync, keeping table availability correct across every device on the floor. that was hard. it just wasn't the thing that surprised me.
+Going in, I thought the hard part of Resvo would be the real-time sync, keeping table availability correct across every device on the floor. That was hard. It just wasn't the thing that surprised me.
 
-what surprised me was how much the staff override the system. the hostess knows table 12 wobbles and won't seat anyone there. waiters move parties around without telling anyone. if the software argues with the staff, the staff wins, every time.
+What surprised me was how much the staff override the system. The hostess knows table 12 wobbles and won't seat anyone there. Waiters move parties around without telling anyone. If the software argues with the staff, the staff wins, every time.
 
-a few things we changed because of that:
+A few things we changed because of that:
 
-the editor now draws the room as it actually is, weird corner included. when the screen matches the room, new staff barely need training on it.
+The editor now draws the room as it actually is, weird corner included. When the screen matches the room, new staff barely need training on it.
 
-almost every action got an undo. reservations move, parties shrink, someone shows up with three extra people. we spent a while writing clever validation before accepting that a fast undo covers more cases than any of it.
+Almost every action got an undo. Reservations move, parties shrink, someone shows up with three extra people. We spent a while writing clever validation before accepting that a fast undo covers more cases than any of it.
 
-most of the job turned out to be figuring out where the software should stay out of the way.
+Most of the job turned out to be figuring out where the software should stay out of the way.

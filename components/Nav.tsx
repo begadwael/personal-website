@@ -11,26 +11,26 @@ export default function Nav() {
     <header className="nav">
       <div className="wrap nav-inner">
         <Link href="/" className="nav-logo">
-          begad<span>.</span>
+          Begad<span>.</span>
         </Link>
         <nav className="nav-links">
           <a href="/#work" className="nav-hide-mobile">
-            work
+            Work
           </a>
           <a href="/#currently" className="nav-hide-mobile">
-            currently
+            Currently
           </a>
           <Link href="/notes" className="nav-hide-mobile">
-            notes
+            Notes
           </Link>
           <a href="/#hi" className="nav-hide-mobile">
-            say hi
+            Say hi
           </a>
           <button
             className="status-pill"
             onClick={() => setStatusIdx((i) => (i + 1) % statuses.length)}
             title="click me"
-            aria-label={`status: ${statuses[statusIdx]}. click to cycle.`}
+            aria-label={`Status: ${statuses[statusIdx]}. Click to cycle.`}
           >
             <span className="status-dot" aria-hidden />
             {statuses[statusIdx]}

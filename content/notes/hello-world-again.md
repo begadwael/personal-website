@@ -1,13 +1,13 @@
 ---
-title: "hello, world (again)"
+title: "Hello, world (again)"
 date: "2026-06-15"
-excerpt: "why i rebuilt my personal website."
+excerpt: "Why I rebuilt my personal website."
 ---
 
-my old website was basically my CV with a hero section. it had stat counters, a skills grid numbered 01 through 09, and at some point i added a "book a free call" button like i was selling consulting hours.
+My old website was basically my CV with a hero section. It had stat counters, a skills grid numbered 01 through 09, and at some point I added a "book a free call" button like I was selling consulting hours.
 
-this one is different on purpose. the projects are still here, but i wrote about them the way i'd explain them to a friend. there's a [currently](/#currently) section i plan to keep updated, and this notes section is where i'll write when i run into something worth writing about, usually from building software for restaurants, construction firms, and one garage.
+This one is different on purpose. The projects are still here, but I wrote about them the way I'd explain them to a friend. There's a [currently](/#currently) section I plan to keep updated, and this notes section is where I'll write when I run into something worth writing about, usually from building software for restaurants, construction firms, and one garage.
 
-we'll see how often that happens.
+We'll see how often that happens.
 
-*(first post, mostly to have something here.)*
+*(First post, mostly to have something here.)*
